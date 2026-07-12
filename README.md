@@ -32,9 +32,9 @@ TOPSIC解答をまとめるところ。
 3. ローカルで動作確認する
 
     ```
-    dotnet run --project topsic -- ABC300A
+    dotnet run --project topsic -- abc233_b
     ```
-    または VS Code で F5 を押し、`ABC300A` を入力する。
+    または VS Code で F5 を押し、`abc233_b` を入力する。
 
 4. TOPSIC に提出する
 
@@ -51,7 +51,7 @@ TOPSIC解答をまとめるところ。
 5. git にコミットする
 
     ```
-    git add topsic/Solutions/ABC300A.vb
-    git commit -m "add ABC300A"
+    git add topsic/Solutions/abc233_b.vb
+    git commit -m "add abc233_b"
     git push
     ```
