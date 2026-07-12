@@ -1,0 +1,12 @@
+Imports System
+
+''' <summary>
+''' 题目：{{PROBLEM_TITLE}}
+''' 本地调试： dotnet run --project topsic -- {{MODULE_NAME}}
+''' 提交 TOPSIC 时：把下面 Run() 的方法体复制进 Module Main 的 Sub Main() 里。
+''' </summary>
+Module {{MODULE_NAME}}
+    Public Sub Run()
+
+    End Sub
+End Module
