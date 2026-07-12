@@ -1,0 +1,13 @@
+## .NET build artifacts
+bin/
+obj/
+
+## Visual Studio / Rider
+.vs/
+.vscode/
+*.user
+*.suo
+
+## OS files
+.DS_Store
+Thumbs.db
